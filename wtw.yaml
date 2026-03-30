@@ -1,59 +1,59 @@
 - name: "Actual binding status"
   device_address: 2
-  address: 43900
+  address: 43900  # not used in pyairios
   input_type: holding
   data_type: uint16
 
 - name: "RF Communication status"
   device_address: 2
-  address: 40101
+  address: 40101  # not used in pyairios
   input_type: holding
   data_type: uint16
 
 - name: "Fault status bound products"
   device_address: 2
-  address: 40103
+  address: 40103  # not used in pyairios
   input_type: holding
   data_type: uint16
 
 - name: "RF node info last seen"
   unit_of_measurement: "s"
   device_address: 2
-  address: 40100
+  address: 40100  # not used in pyairios
   input_type: holding
   data_type: uint16
 
 - name: "Actual ventilation fan speed"
   unit_of_measurement: "%"
   device_address: 2
-  address: 41000
+  address: 41000  # done
   input_type: holding
   data_type: uint16
 
 - name: "Actual exhaust fan speed"
   unit_of_measurement: "%"
   device_address: 2
-  address: 41001
+  address: 41001  # done
   input_type: holding
   data_type: uint16
 
 - name: "Actual inlet fan speed"
   unit_of_measurement: "%"
   device_address: 2
-  address: 41002
+  address: 41002  # done
   input_type: holding
   data_type: uint16
 
 - name: "Error code"
   device_address: 2
-  address: 41003
+  address: 41003  # done
   input_type: holding
   data_type: uint16
 
 - name: "Indoor temperature"
   unit_of_measurement: °C
   device_address: 2
-  address: 41005
+  address: 41005  # done EXHAUST
   input_type: holding
   data_type: float32
   swap: word
@@ -61,7 +61,7 @@
 - name: "Outdoor temperature"
   unit_of_measurement: °C
   device_address: 2
-  address: 41007
+  address: 41007  # done INLET
   input_type: holding
   data_type: float32
   swap: word
@@ -69,7 +69,7 @@
 - name: "Exhaust temperature"
   unit_of_measurement: °C
   device_address: 2
-  address: 41009
+  address: 41009  # done OUTLET
   input_type: holding
   data_type: float32
   swap: word
@@ -77,186 +77,190 @@
 - name: "Supply temperature"
   unit_of_measurement: °C
   device_address: 2
-  address: 41009
+  address: 41011  # SUPPLY was same as Exhaust 41009? issue raised
   input_type: holding
   data_type: float32
   swap: word
 
 - name: "Filter dirty"
   device_address: 2
-  address: 41014
+  address: 41014  # done
   input_type: holding
   data_type: uint16
 
 - name: "Filter time remaining"
   unit_of_measurement: days
   device_address: 2
-  address: 41040
+  address: 41040  #
   input_type: holding
   data_type: uint16
 
 - name: "Filter time percentage"
   unit_of_measurement: "%"
   device_address: 2
-  address: 41042
+  address: 41042  #
   input_type: holding
   data_type: uint16
 
 - name: "Bypass position"
   device_address: 2
-  address: 41016
+  address: 41016  #
   input_type: holding
   data_type: uint16
 
 - name: "Bypass status"
   device_address: 2
-  address: 41051
+  address: 41051  #
   input_type: holding
   data_type: uint16
 
 - name: "Bypass mode"
   device_address: 2
-  address: 41550
+  address: 41550  #
   input_type: holding
   data_type: uint16
 
 - name: "Indoor humidity"
   unit_of_measurement: "%"
   device_address: 2
-  address: 41017
+  address: 41017  #
   input_type: holding
   data_type: uint16
 
 - name: "Outoor humidity"
   unit_of_measurement: "%"
   device_address: 2
-  address: 41018
+  address: 41018  #
   input_type: holding
   data_type: uint16
 
 - name: "Outlet flow level"
-  unit_of_measurement: "m³/h" 
+  unit_of_measurement: "m³/h"
   device_address: 2
-  address: 41021
+  address: 41021  #
   input_type: holding
   data_type: float32
   swap: word
 
 - name: "Requested system ventilation speed"
   device_address: 2
-  address: 41000
+  address: 41000  # same as current speed? > 41500
   input_type: holding
   data_type: uint16
 
 - name: "Fault status"
   device_address: 2
-  address: 41003
+  address: 41003  # done
   input_type: holding
   data_type: uint16
 
 - name: "Remaining time temporary override"
-  unit_of_measurement: "min" 
+  unit_of_measurement: "min"
   device_address: 2
-  address: 41004
+  address: 41004  #
   input_type: holding
   data_type: uint16
 
 - name: "Defrost"
   device_address: 2
-  address: 41015
+  address: 41015  #
   input_type: holding
   data_type: uint16
 
 - name: "Ventiliation speed capable bits"
   device_address: 2
-  address: 41027
+  address: 41027  #
   input_type: holding
   data_type: uint16
 
 - name: "Ventilation RPM exhaust"
-  unit_of_measurement: "RPM" 
+  unit_of_measurement: "RPM"
   device_address: 2
-  address: 41043
+  address: 41043  #
   input_type: holding
   data_type: uint16
 
 - name: "Ventilation RPM supply"
-  unit_of_measurement: "RPM" 
+  unit_of_measurement: "RPM"
   device_address: 2
-  address: 41044
+  address: 41044  #
   input_type: holding
   data_type: uint16
 
 - name: "Standby speed supply"
-  unit_of_measurement: "%" 
+  unit_of_measurement: "%"
   device_address: 2
-  address: 42001
+  address: 42001  #
   input_type: holding
   data_type: uint16
 
 - name: "Standby speed exhaust"
-  unit_of_measurement: "%" 
+  unit_of_measurement: "%"
   device_address: 2
-  address: 42002
+  address: 42002  #
   input_type: holding
   data_type: uint16
 
 - name: "Low speed supply"
-  unit_of_measurement: "%" 
+  unit_of_measurement: "%"
   device_address: 2
-  address: 42003
+  address: 42003  #
   input_type: holding
   data_type: uint16
 
 - name: "Low speed exhaust"
-  unit_of_measurement: "%" 
+  unit_of_measurement: "%"
   device_address: 2
-  address: 42004
+  address: 42004  #
   input_type: holding
   data_type: uint16
 
 - name: "Medium speed supply"
-  unit_of_measurement: "%" 
+  unit_of_measurement: "%"
   device_address: 2
-  address: 42005
+  address: 42005  #
   input_type: holding
   data_type: uint16
 
 - name: "Medium speed exhaust"
-  unit_of_measurement: "%" 
+  unit_of_measurement: "%"
   device_address: 2
-  address: 42006
+  address: 42006 #
   input_type: holding
   data_type: uint16
 
 - name: "High speed supply"
-  unit_of_measurement: "%" 
+  unit_of_measurement: "%"
   device_address: 2
-  address: 42004
+  address: 42004  #
   input_type: holding
   data_type: uint16
 
 - name: "High speed exhaust"
-  unit_of_measurement: "%" 
+  unit_of_measurement: "%"
   device_address: 2
-  address: 42008
+  address: 42008  #
   input_type: holding
   data_type: uint16
 
 - name: "Switch point auto RH"
   device_address: 2
-  address: 49016
+  address: 49016  # done
   input_type: holding
   data_type: uint16
 
 - name: "Switch point auto CO2"
   device_address: 2
-  address: 49017
+  address: 49017  # done
   input_type: holding
   data_type: uint16
 
 - name: "Switch point auto temperature"
   device_address: 2
-  address: 49017
+  address: 49017  # same register as CO2! issue raised
   input_type: holding
   data_type: uint16
+
+# FILTER_RESET 42000 ?
+
+# FROST_PROTECTION_PREHEATER_SETPOINT 42009 ?
